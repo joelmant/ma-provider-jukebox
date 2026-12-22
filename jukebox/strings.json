@@ -1,0 +1,6 @@
+{
+  "manifest": {
+    "name": "Jukebox",
+    "description": "Let party guests pick songs from their phones, played ahead of a default playlist."
+  }
+}

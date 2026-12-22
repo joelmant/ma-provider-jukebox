@@ -1,0 +1,2 @@
+# the tools and the dev container expect Unix line endings, also in a clone on Windows
+* text=auto eol=lf
