@@ -3,7 +3,7 @@
   "domain": "jukebox",
   "stage": "alpha",
   "name": "Jukebox",
-  "description": "Let party guests pick songs from their phones, played ahead of a default playlist.",
+  "description": "Let party guests pick songs from their phones, played ahead of a default playlist. Opens a web page for guests on a port of its own.",
   "codeowners": ["@joelmant"],
   "provides": ["fun"],
   "requirements": [],

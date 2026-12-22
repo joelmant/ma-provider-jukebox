@@ -4,7 +4,10 @@ A community plugin for [Music Assistant](https://music-assistant.io) that lets p
 songs from their phones. Their songs play in the order they were picked, ahead of a default
 playlist that fills the gaps.
 
-**Early development:** the plugin loads, but does nothing yet.
+**Early development:** the plugin opens the port for guests, but only shows a test page there.
+
+Guests reach the plugin on port 8100 of the Music Assistant server, which can be changed in its
+settings. No other port has to be open to them.
 
 ## Develop
 
@@ -14,7 +17,8 @@ VS Code and choose **Reopen in Container**. The checks do not run on Windows out
 because a requirement of the server has no Windows build.
 
 - **Run it:** `scripts/run.sh` starts a server with the plugin on <http://localhost:8095>. Add the
-  plugin under Settings > Plugins. The server keeps its data in `.data/`.
+  plugin under Settings > Plugins, then open <http://localhost:8100>. The server keeps its data in
+  `.data/`.
 - **Check it:**
 
   ```sh

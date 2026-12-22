@@ -1,19 +1,10 @@
 """Tests of the plugin, loaded by a real server."""
 
-import pytest
 from music_assistant_models.enums import ProviderTier, ProviderType
 
 from music_assistant.mass import MusicAssistant
 from music_assistant.models.plugin import PluginProvider
 from tests import DOMAIN
-
-
-@pytest.fixture
-async def instance_id(mass: MusicAssistant) -> str:
-    """Add the plugin to the server, as the host does in the settings."""
-    step = await mass.config.setup_provider(DOMAIN)
-    assert step.result is not None
-    return str(step.result["instance_id"])
 
 
 async def test_server_offers_a_community_plugin(mass: MusicAssistant) -> None:
