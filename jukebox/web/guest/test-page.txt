@@ -1,0 +1,3 @@
+Jukebox test page
+
+Your address is {address}

@@ -1,6 +1,19 @@
 {
   "manifest": {
     "name": "Jukebox",
-    "description": "Let party guests pick songs from their phones, played ahead of a default playlist."
+    "description": "Let party guests pick songs from their phones, played ahead of a default playlist. Opens a web page for guests on a port of its own, and a page for the host in the menu."
+  },
+  "page": {
+    "label": "Jukebox"
+  },
+  "config_entries": {
+    "portal_port": {
+      "label": "Portal port",
+      "description": "The port guests open the jukebox on. The firewall has to let guests reach this port, and nothing else, on the Music Assistant server."
+    }
+  },
+  "errors": {
+    "portal_port_in_use": "Port {0} is already in use by another program. Stop that program, or choose another portal port in the settings of the jukebox.",
+    "portal_port_not_opened": "Port {0} can not be opened for the guest portal."
   }
 }
