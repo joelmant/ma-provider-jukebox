@@ -1,20 +1,46 @@
 {
   "name": "Music Assistant provider",
-  "build": {"dockerfile": "Dockerfile"},
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "features": {
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
+  "mounts": [
+    "source=claude-code-jukebox,target=/root/.claude,type=volume"
+  ],
   "containerEnv": {
     "UV_PROJECT_ENVIRONMENT": "/opt/venv",
-    "UV_LINK_MODE": "copy"
+    "UV_LINK_MODE": "copy",
+    "CLAUDE_CONFIG_DIR": "/root/.claude"
   },
   "postCreateCommand": "uv sync --locked && uv run pre-commit install",
-  "forwardPorts": [8095],
-  "portsAttributes": {"8095": {"label": "Music Assistant", "onAutoForward": "openBrowser"}},
+  "forwardPorts": [
+    8095,
+    8100
+  ],
+  "portsAttributes": {
+    "8095": {
+      "label": "Music Assistant",
+      "onAutoForward": "openBrowser"
+    },
+    "8100": {
+      "label": "Jukebox portal"
+    }
+  },
   "customizations": {
     "vscode": {
-      "extensions": ["ms-python.python", "ms-python.mypy-type-checker", "charliermarsh.ruff"],
+      "extensions": [
+        "ms-python.python",
+        "ms-python.mypy-type-checker",
+        "charliermarsh.ruff"
+      ],
       "settings": {
         "python.defaultInterpreterPath": "/opt/venv/bin/python",
         "python.testing.pytestEnabled": true,
-        "[python]": {"editor.defaultFormatter": "charliermarsh.ruff"}
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff"
+        }
       }
     }
   }
