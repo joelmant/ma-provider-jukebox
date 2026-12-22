@@ -4,10 +4,14 @@ A community plugin for [Music Assistant](https://music-assistant.io) that lets p
 songs from their phones. Their songs play in the order they were picked, ahead of a default
 playlist that fills the gaps.
 
-**Early development:** the plugin opens the port for guests, but only shows a test page there.
+**Early development:** the plugin opens the port for guests and a page for the host, but both only
+show test information.
 
 Guests reach the plugin on port 8100 of the Music Assistant server, which can be changed in its
 settings. No other port has to be open to them.
+
+The host page is in the Music Assistant menu under **Extras > Jukebox**, for admins only. It ends when
+the plugin reloads, such as after a change of its settings; open it again from the menu.
 
 ## Develop
 

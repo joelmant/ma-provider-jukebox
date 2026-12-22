@@ -3,10 +3,15 @@
   "domain": "jukebox",
   "stage": "alpha",
   "name": "Jukebox",
-  "description": "Let party guests pick songs from their phones, played ahead of a default playlist. Opens a web page for guests on a port of its own.",
+  "description": "Let party guests pick songs from their phones, played ahead of a default playlist. Opens a web page for guests on a port of its own, and a page for the host in the menu.",
   "codeowners": ["@joelmant"],
   "provides": ["fun"],
   "requirements": [],
   "documentation": "https://github.com/joelmant/ma-provider-jukebox#readme",
-  "multi_instance": false
+  "multi_instance": false,
+  "page": {
+    "label": "Jukebox",
+    "scope": "config.providers.write",
+    "icon": "mdi-music-box-multiple"
+  }
 }
